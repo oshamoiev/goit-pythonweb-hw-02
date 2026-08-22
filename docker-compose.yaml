@@ -1,0 +1,14 @@
+services:
+    web-hw02:
+        container_name: web-hw02
+        build: .
+        ports:
+        - "8000:8000"
+    postgres-hw02:
+        image: postgres:17
+        environment:
+            POSTGRES_USER: postgres
+            POSTGRES_PASSWORD: 567234
+            POSTGRES_DB: hw02
+        ports:
+        - "5432:5432"
